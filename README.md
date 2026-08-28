@@ -1,4 +1,4 @@
-# rennanraposo.github.io
+# gabriel240705.github.io
 # Sistema para Ensalamento
 
 > Este repositório é destinado a fins acadêmicos, para teste de aula.
