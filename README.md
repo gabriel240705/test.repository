@@ -14,7 +14,7 @@ Este projeto servirá para auxiliar instituições de ensino com o **ensalamento
 | **Instituição** | Centro Universitário Autônomo do Brasil (UniBrasil) |
 | **Disciplina** | Prática Profissional de Desenvolvimento |
 | **Turma** | 2EASN |
-| **Professor** | [Frank Alcantara](https://frankalcantara.com/) |
+| **Professor** || [Frank Alcantara](https://frankalcantara.com/) |
 
 ## 👥 Equipe
 
